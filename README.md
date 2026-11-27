@@ -1,4 +1,4 @@
-<p align="right"><img src="https://img.shields.io/badge/English-2F81F7?style=for-the-badge" alt="English (active)"> <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-30363D?style=for-the-badge" alt="Português"></a></p>
+<p align="right"><img src="https://img.shields.io/badge/English-2F81F7?style=for-the-badge" alt="English (active)"> <a href="https://github.com/AiltonGonzales/AiltonGonzales/blob/main/README.pt-BR.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-30363D?style=for-the-badge" alt="Português"></a></p>
 
 ## Ailton Gonzales Jr.
 
