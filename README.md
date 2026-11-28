@@ -16,8 +16,6 @@ Most of my work lives in private company repositories, so here is how I approach
 
 ### Stack
 
-<sub>Ordered by how often each one shows up across the 70+ repositories I've worked on.</sub>
-
 - **Languages:** TypeScript · JavaScript · Python · C# · Kotlin · SQL · Shell · PowerShell · HCL · Go · Java · Rust
 - **Telemetry:** structured logging (Winston, Pino) · OpenTelemetry · Prometheus · BetterStack · Datadog · AWS CloudWatch · AWS X-Ray · Sentry · Grafana
 - **Security:** JWT · schema validation (Zod, Joi, AJV) · secrets management (AWS SSM, Secrets Manager, Infisical, External Secrets) · OAuth 2.0 client credentials · Keycloak · AES encryption · HMAC signing · bcrypt · rate limiting · cert-manager · AWS KMS
